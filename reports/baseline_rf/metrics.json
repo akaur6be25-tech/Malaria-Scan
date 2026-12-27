@@ -1,0 +1,123 @@
+{
+  "model": "baseline_rf",
+  "display_name": "Baseline: colour features + RF",
+  "thresholds_chosen_on_validation": {
+    "default": 0.5,
+    "youden": 0.4809,
+    "screening": 0.1333,
+    "screening_min_recall": 0.98
+  },
+  "validation": {
+    "threshold": 0.5,
+    "accuracy": 0.9623,
+    "balanced_accuracy": 0.9624,
+    "precision": 0.9708,
+    "recall_sensitivity": 0.954,
+    "specificity": 0.9708,
+    "npv": 0.954,
+    "f1": 0.9623,
+    "mcc": 0.9248,
+    "cohen_kappa": 0.9247,
+    "roc_auc": 0.9892,
+    "pr_auc": 0.9914,
+    "brier": 0.0314,
+    "ece": 0.0136,
+    "tn": 1929,
+    "fp": 58,
+    "fn": 93,
+    "tp": 1929,
+    "n": 4009
+  },
+  "test": {
+    "default": {
+      "threshold": 0.5,
+      "accuracy": 0.9622,
+      "balanced_accuracy": 0.962,
+      "precision": 0.976,
+      "recall_sensitivity": 0.9467,
+      "specificity": 0.9773,
+      "npv": 0.9495,
+      "f1": 0.9611,
+      "mcc": 0.9247,
+      "cohen_kappa": 0.9243,
+      "roc_auc": 0.9916,
+      "pr_auc": 0.9923,
+      "brier": 0.0304,
+      "ece": 0.0132,
+      "tn": 1937,
+      "fp": 45,
+      "fn": 103,
+      "tp": 1828,
+      "n": 3913
+    },
+    "youden": {
+      "threshold": 0.4809,
+      "accuracy": 0.9627,
+      "balanced_accuracy": 0.9625,
+      "precision": 0.976,
+      "recall_sensitivity": 0.9477,
+      "specificity": 0.9773,
+      "npv": 0.9504,
+      "f1": 0.9616,
+      "mcc": 0.9257,
+      "cohen_kappa": 0.9253,
+      "roc_auc": 0.9916,
+      "pr_auc": 0.9923,
+      "brier": 0.0304,
+      "ece": 0.0132,
+      "tn": 1937,
+      "fp": 45,
+      "fn": 101,
+      "tp": 1830,
+      "n": 3913
+    },
+    "screening": {
+      "threshold": 0.1333,
+      "accuracy": 0.9364,
+      "balanced_accuracy": 0.9369,
+      "precision": 0.899,
+      "recall_sensitivity": 0.9814,
+      "specificity": 0.8925,
+      "npv": 0.9801,
+      "f1": 0.9384,
+      "mcc": 0.8764,
+      "cohen_kappa": 0.8729,
+      "roc_auc": 0.9916,
+      "pr_auc": 0.9923,
+      "brier": 0.0304,
+      "ece": 0.0132,
+      "tn": 1769,
+      "fp": 213,
+      "fn": 36,
+      "tp": 1895,
+      "n": 3913
+    }
+  },
+  "test_ci95_at_0.5": {
+    "accuracy": [
+      0.9568,
+      0.9673
+    ],
+    "recall_sensitivity": [
+      0.9374,
+      0.9554
+    ],
+    "specificity": [
+      0.971,
+      0.9835
+    ],
+    "f1": [
+      0.9549,
+      0.9666
+    ],
+    "roc_auc": [
+      0.9893,
+      0.9936
+    ]
+  },
+  "patient_level": {
+    "patients": 29,
+    "mean_abs_error_parasitemia_pct_points": 2.67,
+    "mean_patient_accuracy": 0.9622
+  }
+}

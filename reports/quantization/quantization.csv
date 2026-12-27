@@ -1,0 +1,6 @@
+model,variant,size_mb,latency_ms,accuracy,recall_sensitivity,specificity,roc_auc,agreement_with_keras
+custom_cnn,keras (original),14.6468,31.6899,0.9576,0.9404,0.9743,0.9878,1.0
+custom_cnn,tflite fp32,4.8302,126.1256,0.9576,0.9404,0.9743,0.9878,1.0
+custom_cnn,tflite fp16,2.424,125.7697,0.9576,0.9404,0.9743,0.9878,1.0
+custom_cnn,tflite dynamic,1.2335,56.862,0.9576,0.9404,0.9743,0.9878,1.0
+custom_cnn,tflite int8,1.2452,57.3457,0.9576,0.9404,0.9743,0.9875,1.0

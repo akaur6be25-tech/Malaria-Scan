@@ -1,0 +1,11 @@
+{
+  "config": {
+    "model": "baseline_rf",
+    "n_estimators": 300,
+    "features": 58
+  },
+  "params": {
+    "total": "n/a (random forest)"
+  },
+  "train_seconds": 228.2
+}

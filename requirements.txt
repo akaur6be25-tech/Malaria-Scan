@@ -1,0 +1,9 @@
+# Use Python 3.12 (TensorFlow does not support Python 3.14 yet)
+tensorflow>=2.16
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+opencv-python-headless
+streamlit

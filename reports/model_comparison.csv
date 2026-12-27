@@ -1,0 +1,3 @@
+model,accuracy,precision,recall_sensitivity,specificity,f1,roc_auc,pr_auc,mcc,fn,fp,screening_sensitivity,screening_specificity,params,size_mb,train_min
+Baseline: colour features + RF,0.9622,0.976,0.9467,0.9773,0.9611,0.9916,0.9923,0.9247,103,45,0.9814,0.8925,n/a (random forest),,3.8
+Custom CNN,0.9576,0.9727,0.9404,0.9743,0.9563,0.9878,0.9889,0.9156,115,51,0.9793,0.8416,,,

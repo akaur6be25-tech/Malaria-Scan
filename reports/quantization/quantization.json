@@ -1,0 +1,57 @@
+[
+  {
+    "model": "custom_cnn",
+    "variant": "keras (original)",
+    "size_mb": 14.6468,
+    "latency_ms": 31.6899,
+    "accuracy": 0.9576,
+    "recall_sensitivity": 0.9404,
+    "specificity": 0.9743,
+    "roc_auc": 0.9878,
+    "agreement_with_keras": 1.0
+  },
+  {
+    "model": "custom_cnn",
+    "variant": "tflite fp32",
+    "size_mb": 4.8302,
+    "latency_ms": 126.1256,
+    "accuracy": 0.9576,
+    "recall_sensitivity": 0.9404,
+    "specificity": 0.9743,
+    "roc_auc": 0.9878,
+    "agreement_with_keras": 1.0
+  },
+  {
+    "model": "custom_cnn",
+    "variant": "tflite fp16",
+    "size_mb": 2.424,
+    "latency_ms": 125.7697,
+    "accuracy": 0.9576,
+    "recall_sensitivity": 0.9404,
+    "specificity": 0.9743,
+    "roc_auc": 0.9878,
+    "agreement_with_keras": 1.0
+  },
+  {
+    "model": "custom_cnn",
+    "variant": "tflite dynamic",
+    "size_mb": 1.2335,
+    "latency_ms": 56.862,
+    "accuracy": 0.9576,
+    "recall_sensitivity": 0.9404,
+    "specificity": 0.9743,
+    "roc_auc": 0.9878,
+    "agreement_with_keras": 1.0
+  },
+  {
+    "model": "custom_cnn",
+    "variant": "tflite int8",
+    "size_mb": 1.2452,
+    "latency_ms": 57.3457,
+    "accuracy": 0.9576,
+    "recall_sensitivity": 0.9404,
+    "specificity": 0.9743,
+    "roc_auc": 0.9875,
+    "agreement_with_keras": 1.0
+  }
+]

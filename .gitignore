@@ -1,0 +1,24 @@
+# Data (27k images - download with `python -m malariascan.data download`)
+data/raw/
+data/splits/index_clean.csv
+*.zip
+
+# Large model artefacts (keep the small TFLite int8 model if you want a ready-to-run demo)
+models/*_savedmodel/
+models/*.keras
+!models/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
